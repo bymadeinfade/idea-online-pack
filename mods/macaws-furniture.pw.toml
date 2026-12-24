@@ -1,0 +1,13 @@
+filename = 'mcw-furniture-3.4.1-mc1.20.1forge.jar'
+name = "Macaw's Furniture"
+side = 'both'
+
+[download]
+hash = 'c05189646bbde5c0d4486b93de0d707115f8445c'
+hash-format = 'sha1'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/dtWC90iB/versions/mvGf4LNK/mcw-furniture-3.4.1-mc1.20.1forge.jar'
+
+[update.modrinth]
+mod-id = 'dtWC90iB'
+version = 'mvGf4LNK'
