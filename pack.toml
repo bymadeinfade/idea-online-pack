@@ -1,12 +1,12 @@
 name = "Idea Online"
 author = "bymadeinfade"
-version = "1.0.2"
+version = "1.0.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "49c76342dbe5b63303665addc42d77b9e582b615fffd7e02113ced625b739c70"
+hash = "225bb24e63c0abfe1d847c7d7a93996bd444d0c85127a5478f7e14c3fbaffbf1"
 
 [versions]
 minecraft = "1.20.1"
