@@ -1,0 +1,13 @@
+filename = 'MTR-forge-4.0.5+1.20.1.jar'
+name = 'Minecraft Transit Railway'
+side = 'both'
+
+[download]
+hash = 'dfbdd1a3cb6506b1979ac48b2622c5a79735592ccc3d382c1f673a1e68f0d1d2ddb37262840e21249838f423abdd73d075125a38d025b8048da880b1563d531b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/XKPAmI6u/versions/R05lh1Ys/MTR-forge-4.0.5%2B1.20.1.jar'
+
+[update.modrinth]
+mod-id = 'XKPAmI6u'
+version = 'R05lh1Ys'

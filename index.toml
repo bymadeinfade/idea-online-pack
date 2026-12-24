@@ -1,0 +1,155 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/anti-creeper-grief.pw.toml"
+hash = "784943bde68fb702d3f3b6af076b5c2e0471660c89c293778e7b62e268adc0c5"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "af40f73a02cd4871a146690021f28bb7d2f8a37ace5545bafd502db09f13db15"
+metafile = true
+
+[[files]]
+file = "mods/baguettelib.pw.toml"
+hash = "7cbdd0b233328e5be27021813395058acd31379f076940138846412f3c7d77dc"
+metafile = true
+
+[[files]]
+file = "mods/caelus.pw.toml"
+hash = "7ea1d21175cf0700a6b7d6aca7d31851c4ebf5b4e28e5100f04fd13ccceb7a7f"
+metafile = true
+
+[[files]]
+file = "mods/corpse-x-curios-api-compat.pw.toml"
+hash = "3df5f56c119dcb1b18abdc8b3d0b715725f7dbec3de29d8cbfe7f43be2d224a5"
+metafile = true
+
+[[files]]
+file = "mods/corpse.pw.toml"
+hash = "c5cb8121a54c46d396dda139c9063b9e5476b42b70e5d45163271eedd4958733"
+metafile = true
+
+[[files]]
+file = "mods/curios.pw.toml"
+hash = "e2983584eb304dd70d2ac003cb973192fc4b7adb9c9a9ecd9b2d90e436d30a2c"
+metafile = true
+
+[[files]]
+file = "mods/elytra-slot.pw.toml"
+hash = "7c58c59bb81b56c9af40cd6ca86615e8ca4d311d6949e166d22d890937abbf99"
+metafile = true
+
+[[files]]
+file = "mods/embeddium.pw.toml"
+hash = "1b44d40403e4eebc3731d4ebba5d74ee025c093a0337c5581c39fbcb0a3602f0"
+metafile = true
+
+[[files]]
+file = "mods/entity-model-features.pw.toml"
+hash = "dbf228d58d4bfee83b9f78c7dbb84b5c382dbaa5176120088ce97200146a2412"
+metafile = true
+
+[[files]]
+file = "mods/entitytexturefeatures.pw.toml"
+hash = "9c47ae076ae99bb1c6fc7a1205586a562d126eafa6e98de156e2191fbb066ef4"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "e2a7e5959fa0d84c52559448e3a9feaa59b929ddf3a955b03f624173724302c0"
+metafile = true
+
+[[files]]
+file = "mods/forgematica.pw.toml"
+hash = "38665f2cbf22aae6c48b1d49ba42cdebffe790936c5e2c6be1b54ef897b3fc4b"
+metafile = true
+
+[[files]]
+file = "mods/forgematicaprinter.pw.toml"
+hash = "9a96b353959dd553d03e7c3bb27c0b6da3ff1d1732a528f565efc2403c32453a"
+metafile = true
+
+[[files]]
+file = "mods/framework.pw.toml"
+hash = "53309d89afef97804d7f398647f9620b6c6fd6de94e5f51b1d6596c92991653f"
+metafile = true
+
+[[files]]
+file = "mods/idea-economy.jar"
+hash = "42e4555fe0798ec08773169f4c5c6c95328609d36d217fdc7bf3ab50b77304b8"
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "867dcf4c9d148c039fed42e2f94a5e5c91012602270406d53c0b67def62ec819"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "a655984b57030710d34e1e3cc7fa6fcc26087fd401e98500cc2b9d88d25f7199"
+metafile = true
+
+[[files]]
+file = "mods/mafglib.pw.toml"
+hash = "042bbc9b6d25fb9d3ffd14afb140aff9f5aea552cbe51cfa21d2bdc526ff0bed"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "beb5f38b23ddad604433abe5c561130afd9d247bef59417dfdd18f8a6bda05a7"
+metafile = true
+
+[[files]]
+file = "mods/minecraft-transit-railway.pw.toml"
+hash = "fb056827c37fc47ec83be94a9ffc5f12dbc08c0fadac5069ff2a4ac6a8cd73e6"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "6a91bd9167c1daf36f1fb0cedbadce95e409f7c32f0543cdd3615cb3a3ab193b"
+metafile = true
+
+[[files]]
+file = "mods/mrcrayfishs-furniture-mod-tools-refurbished.pw.toml"
+hash = "e994da2a78f66c737fbfe6c78449a4ab0b908c5802f8a0311d0747c20e1aea3c"
+metafile = true
+
+[[files]]
+file = "mods/oculus.pw.toml"
+hash = "38777931a75d215304455bb30135f001651eff0797c5dabf174b5fd98ad28fa1"
+metafile = true
+
+[[files]]
+file = "mods/ok-zoomer.pw.toml"
+hash = "cf063aa802b8df98e62d11971bae03f93f9194a9faf9fbadef96ff9996480d74"
+metafile = true
+
+[[files]]
+file = "mods/radium.pw.toml"
+hash = "2dfd3b866b29b9b09e55d6cb81459fcea589818d3effaa86b9b647eb597f66cf"
+metafile = true
+
+[[files]]
+file = "mods/refurbished-furniture.pw.toml"
+hash = "e9a6927529406761c9acda4a8845faaae25cf0c7ea4a73772bc9d9e776345623"
+metafile = true
+
+[[files]]
+file = "mods/ultimate-car-mod.pw.toml"
+hash = "bb3f4fe9ee4455110a050b45c7bbb8115791cc50b1fd3370bcd071b9b66da2d2"
+metafile = true
+
+[[files]]
+file = "mods/worldedit.pw.toml"
+hash = "d01a685bc17194989aec70f1a8b9f665b0d3953527800260dd60b5b00e48be8c"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "e17e3916ade858e20c4458f94d126cf7e5fbb1312c2355536023e23de855aa0e"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "56eb97e95ccc0eb17b50a7722709bfca1c942823b3547f9d46a63d39f1271b1d"
+metafile = true

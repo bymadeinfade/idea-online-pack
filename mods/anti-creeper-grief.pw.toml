@@ -1,0 +1,13 @@
+filename = 'alexs_anti_creeper_grief_2.0.2_mod_1.19.4-1.20.6.jar'
+name = 'Anti Creeper Grief: No Creeper Block Damage'
+side = 'both'
+
+[download]
+hash = '29b7c9e0cdf1b85f47cd74284bd597e1ada09d73b0675dfc02994a49944b4f427a30d95cce6ca51f540cdf427c316891d287c9387979fe2ad73e03389ec70f43'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/vabpQVxW/versions/D5qkTkmC/alexs_anti_creeper_grief_2.0.2_mod_1.19.4-1.20.6.jar'
+
+[update.modrinth]
+mod-id = 'vabpQVxW'
+version = 'D5qkTkmC'
