@@ -72,7 +72,7 @@ metafile = true
 
 [[files]]
 file = "mods/idea-economy.jar"
-hash = "c23ab40b74bda19c71438767b2188b52630f4d25ec39f2834410fc94f6f1d29f"
+hash = "d2138fe980a971e610db58b5bb97207cb6601e4c036afdb3abb897c51edc7c1b"
 
 [[files]]
 file = "mods/jade.pw.toml"
